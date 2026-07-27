@@ -1,0 +1,141 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+/* BODY */
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    text-align:center;
+}
+/* MENU */
+.menu{
+    position:sticky;
+    top:0;
+    background:#333;
+    color:white;
+    padding:20px;
+    font-size:25px;
+}
+/* PROFILE */
+.profile{
+    margin-top:40px;
+}
+
+.profile img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:5px solid royalblue;
+}
+/* ABOUT */
+.about{
+    width:80%;
+    margin:30px auto;
+    line-height:30px;
+}
+/* TABLE */
+table{
+    margin:30px auto;
+    border-collapse:collapse;
+}
+
+table,
+th,
+td{
+    border:2px solid black;
+}
+
+th,
+td{
+    padding:15px;
+}
+
+/* BUTTON */
+
+button{
+    padding:15px 30px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:royalblue;
+    color:white;
+    transition:.4s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:tomato;
+}
+/* INPUT */
+input{
+    padding:12px;
+    width:250px;
+    margin:10px;
+}
+/* FLEX */
+.social{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+/* GRID */
+.grid{
+    width:80%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.box{
+    background:violet;
+    color:white;
+    height:120px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+}
+/* RESULT */
+pre{
+    background:white;
+    width:80%;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    text-align:left;
+    overflow:auto;
+}
+/* ANIMATION */
+#title{
+    animation:colorChange 2s infinite alternate;
+}
+
+@keyframes colorChange{
+    from{
+        color:royalblue;
+
+    }to{
+        color:crimson;
+    }
+}
+/* RESPONSIVE */
+@media(max-width:768px){
+    .social{
+        flex-direction:column;
+    }
+    .grid{
+        grid-template-columns:1fr;
+    }
+    img{
+        width:150px;
+        height:150px;
+    }
+}

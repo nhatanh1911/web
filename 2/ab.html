@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio - Nhật Anh</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- MENU -->
+        <header class="menu">
+            <h1>MY WEBSITE</h1>
+        </header>
+        <!-- GIỚI THIỆU -->
+        <section class="profile">
+            <img src="abc.jpg" alt="Ảnh đại diện">
+            <h1 id="title">Nguyễn Nhật Anh</h1>
+            <p>Front-end Developer</p>
+        </section>
+        <!-- THÔNG TIN -->
+        <section class="about">
+            <h2>Giới thiệu</h2>
+            <p>
+                Xin chào, mình đang học HTML, CSS và JavaScript.
+            </p>
+            <p>
+                Mục tiêu của mình là trở thành Front-end Developer.
+            </p>
+        </section>
+        <!-- BẢNG -->
+        <section>
+            <h2>Thông tin</h2>
+            <table>
+                <tr>
+                    <th>Tên</th>
+                    <th>Tuổi</th>
+                    <th>Trường</th>
+                    <th>Email</th>
+                </tr>
+                <tr>
+                    <td>Nguyễn Nhật Anh</td>
+                    <td>20</td>
+                    <td>ĐH Công Nghệ</td>
+                    <td>abc@vnu.edu.vn</td>
+                </tr>
+            </table>
+        </section>
+        <!-- BUTTON -->
+        <section class="social">
+            <button id="facebookBtn">Facebook</button>
+            <button id="githubBtn">Github</button>
+            <button id="zaloBtn">Zalo</button>
+            <button id="followBtn">Follow</button>
+        </section>
+        <!-- INPUT -->
+        <section>
+            <h2>Đổi tiêu đề</h2>
+            <label for="username">Tên</label>
+            <input
+                type="text"
+                id="username"
+                placeholder="Nhập tên">
+            <button id="changeTitleBtn">
+                Đổi tiêu đề
+            </button>
+        </section>
+        <!-- FORM -->
+        <section>
+            <h2>Đăng nhập</h2>
+            <form id="loginForm">
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Tên">
+                <br><br>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email">
+                <br><br>
+                <button type="submit">
+                    Đăng nhập
+                </button>
+            </form>
+        </section>
+        <!-- GRID -->
+        <section>
+            <h2>Grid Demo</h2>
+            <div class="grid">
+                <div class="box">1</div>
+                <div class="box">2</div>
+                <div class="box">3</div>
+                <div class="box">4</div>
+                <div class="box">5</div>
+                <div class="box">6</div>
+                <div class="box">7</div>
+                <div class="box">8</div>
+                <div class="box">9</div>
+            </div>
+        </section>
+        <!-- JSON -->
+        <section>
+            <button id="jsonBtn">
+                Hiển thị JSON
+            </button>
+            <pre id="jsonResult"></pre>
+        </section>
+        <!-- PROMISE -->
+        <section>
+            <button id="promiseBtn">
+                Promise
+            </button>
+        </section>
+        <!-- FETCH -->
+        <section>
+            <button id="getBtn">
+                GET
+            </button>
+            <button id="postBtn">
+                POST
+            </button>
+            <button id="putBtn">
+                PUT
+            </button>
+            <button id="deleteBtn">
+                DELETE
+            </button>
+            <pre id="fetchResult"></pre>
+        </section>
+        <!-- LOCATION -->
+        <section>
+            <button id="reloadBtn">
+                Reload
+            </button>
+            <button id="hostnameBtn">
+                Hostname
+            </button>
+            <button id="confirmBtn">
+                Confirm
+            </button>
+        </section>
+        <!-- querySelectorAll -->
+        <section>
+            <button id="colorBtn">
+                Đổi màu tất cả Button
+            </button>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>
